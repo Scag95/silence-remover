@@ -1,0 +1,29 @@
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Generated output
+*_edited*
+*_project.json
+project.json
+
+# Old scripts (superseded by silence_remover.py)
+analyze_audio.py
+edit_video.py
+generate_capcut_project.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
